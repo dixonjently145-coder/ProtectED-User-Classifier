@@ -69,7 +69,6 @@ synthetic_dataset_v3.py          dataset generation + evaluation
 Synthetic_Dataset_v3_Clean.xlsx  clean synthetic dataset (training)
 Synthetic_Dataset_v3_Noisy.xlsx  noisy synthetic dataset (evaluation)
 model.pkl                        pre-trained KNN model (k=5)
-ProtectED_Report.docx            internship report
 requirements.txt                 Python dependencies
 ```
 
